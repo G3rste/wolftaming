@@ -119,7 +119,7 @@
     {
         "side": "server",
         "op": "add",
-        "path": "/server/behaviors/10/aitasks/-",
+        "path": "/behaviorConfigs/taskai/aitasks/-",
         "value": {
             "code": "useinventory",
             "animation": "eat",

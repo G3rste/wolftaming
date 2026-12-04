@@ -2,7 +2,7 @@
     {
         "side": "server",
         "op": "addeach",
-        "path": "/server/behaviors/11/aitasks/0/entityCodes/-",
+        "path": "/behaviorConfigs/taskai/aitasks/0/entityCodes/-",
         "value": [
             "dog-wolf-male",
             "dog-wolf-female",
