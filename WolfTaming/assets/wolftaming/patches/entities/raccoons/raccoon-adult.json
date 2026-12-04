@@ -2,7 +2,7 @@
     {
         "side": "server",
         "op": "addeach",
-        "path": "/server/behaviors/10/aitasks/0/entityCodes/-",
+        "path": "/behaviorConfigs/taskai/aitasks/0/entityCodes/-",
         "value": [
             "dog-wolf-male",
             "dog-wolf-female",
@@ -18,7 +18,7 @@
     {
         "side": "server",
         "op": "addeach",
-        "path": "/server/behaviors/10/aitasks/1/entityCodes/-",
+        "path": "/behaviorConfigs/taskai/aitasks/1/entityCodes/-",
         "value": [
             "dog-wolf-male",
             "dog-wolf-female",
@@ -34,7 +34,7 @@
     {
         "side": "server",
         "op": "addeach",
-        "path": "/server/behaviors/10/aitasks/2/entityCodes/-",
+        "path": "/behaviorConfigs/taskai/aitasks/2/entityCodes/-",
         "value": [
             "dog-wolf-male",
             "dog-wolf-female",

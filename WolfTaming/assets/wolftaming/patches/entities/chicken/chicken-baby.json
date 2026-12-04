@@ -18,10 +18,9 @@
         "value": {
             "code": "stayclosetoshepherd",
             "priority": 1.4,
-            "movespeed": 0.01,
+            "fastestGait": "run",
             "maxDistance": 7,
-            "searchRange": 10,
-            "animation": "Run"
+            "searchRange": 10
         },
         "file": "game:entities/animal/bird/chicken-baby.json"
     }

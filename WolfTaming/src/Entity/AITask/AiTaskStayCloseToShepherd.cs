@@ -18,7 +18,7 @@ namespace WolfTaming
             if (lastCheck + 20000 < entity.Api.World.ElapsedMilliseconds && entity.WatchedAttributes.GetInt("generation", 0) > 0)
             {
                 lastCheck = entity.World.ElapsedMilliseconds;
-                var candidate = entity.World.GetNearestEntity(entity.Pos.XYZ, range, 2, e => e?.Properties?.Attributes?["IsShepherd"].AsBool() == true);
+                var candidate = entity.World.GetNearestEntity(entity.Pos.XYZ, searchRange, 2, e => e?.Properties?.Attributes?["IsShepherd"].AsBool() == true);
 
                 if (candidate != null)
                 {

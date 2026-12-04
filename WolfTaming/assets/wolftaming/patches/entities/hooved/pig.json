@@ -2,7 +2,7 @@
     {
         "side": "server",
         "op": "addeach",
-        "path": "/server/behaviors/10/aitasks/0/entityCodes/-",
+        "path": "/behaviorConfigs/taskai/aitasks/0/entityCodes/-",
         "value": [
             "dog-wolf-male",
             "dog-wolf-female",
@@ -14,7 +14,7 @@
     {
         "side": "server",
         "op": "addeach",
-        "path": "/server/behaviors/10/aitasks/1/entityCodes/-",
+        "path": "/behaviorConfigs/taskai/aitasks/1/entityCodes/-",
         "value": [
             "dog-wolf-male",
             "dog-wolf-female",
@@ -26,7 +26,31 @@
     {
         "side": "server",
         "op": "addeach",
-        "path": "/server/behaviors/10/aitasks/2/entityCodes/-",
+        "path": "/behaviorConfigs/taskai/aitasks/3/entityCodes/-",
+        "value": [
+            "dog-wolf-male",
+            "dog-wolf-female",
+            "dog-hunting-male",
+            "dog-hunting-female"
+        ],
+        "file": "game:entities/animal/mammal/hooved/pig-adult.json"
+    },
+    {
+        "side": "server",
+        "op": "addeach",
+        "path": "/behaviorConfigs/taskai/aitasks/4/entityCodes/-",
+        "value": [
+            "dog-wolf-male",
+            "dog-wolf-female",
+            "dog-hunting-male",
+            "dog-hunting-female"
+        ],
+        "file": "game:entities/animal/mammal/hooved/pig-adult.json"
+    },
+    {
+        "side": "server",
+        "op": "addeach",
+        "path": "/behaviorConfigs/taskai/aitasks/2/entityCodes/-",
         "value": [
             "dog-wolf-male",
             "dog-wolf-female",
@@ -38,22 +62,20 @@
     {
         "side": "server",
         "op": "add",
-        "path": "/server/behaviors/10/aitasks/-",
+        "path": "/behaviorConfigs/taskai/aitasks/-",
         "value": {
             "code": "stayclosetoshepherd",
             "priority": 1.4,
-            "movespeed": 0.03,
+            "fastestGait": "gallop",
             "maxDistance": 7,
-            "searchRange": 10,
-            "animation": "Run",
-            "animationSpeed": 5
+            "searchRange": 10
         },
         "file": "game:entities/animal/mammal/hooved/pig-adult.json"
     },
     {
         "side": "server",
         "op": "addeach",
-        "path": "/server/behaviors/10/aitasks/0/entityCodes/-",
+        "path": "/behaviorConfigs/taskai/aitasks/0/entityCodes/-",
         "value": [
             "dog-wolf-male",
             "dog-wolf-female",
@@ -65,15 +87,13 @@
     {
         "side": "server",
         "op": "add",
-        "path": "/server/behaviors/10/aitasks/-",
+        "path": "/behaviorConfigs/taskai/aitasks/-",
         "value": {
             "code": "stayclosetoshepherd",
             "priority": 1.4,
-            "movespeed": 0.015,
+            "fastestGait": "gallop",
             "maxDistance": 7,
-            "searchRange": 10,
-            "animation": "Run",
-            "animationSpeed": 5
+            "searchRange": 10
         },
         "file": "game:entities/animal/mammal/hooved/pig-baby.json"
     }
